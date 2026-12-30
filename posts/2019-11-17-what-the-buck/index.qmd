@@ -55,7 +55,7 @@ library(tidyr)
 ```
 
 
-There is some hocus-pocus to set up your credentials to access the spotify data which does require a paid spotify account. The spotifyr developer provides some nice instructions [here](https://github.com/charlie86/spotifyr#authentication) and the [spotify developer guide](https://developer.spotify.com/documentation/web-api/quick-start/) provides a few more details. Probably the most important thing to note here is that you want to save your spotify credentials in your `.Renviron` file. If you've never dealt with environment variables in R before, [Efficient R programming]((https://csgillespie.github.io/efficientR/set-up.html#r-startup)) provides a succinct description. In a nutshell our `.Renviron` file is a way for us to provide the value of a variable consistently across sessions and outside of a script. I always edit it with the usethis package:
+There is some hocus-pocus to set up your credentials to access the spotify data which does require a paid spotify account. The spotifyr developer provides some nice instructions [here](https://github.com/charlie86/spotifyr#authentication) and the [spotify developer guide](https://developer.spotify.com/documentation/web-api/quick-start/) provides a few more details. Probably the most important thing to note here is that you want to save your spotify credentials in your `.Renviron` file. If you've never dealt with environment variables in R before, [Efficient R programming](https://csgillespie.github.io/efficientR/set-up.html#r-startup) provides a succinct description. In a nutshell our `.Renviron` file is a way for us to provide the value of a variable consistently across sessions and outside of a script. I always edit it with the usethis package:
 
 ```{r, eval=FALSE}
 edit_r_environ()
@@ -118,7 +118,7 @@ ggplot(cumulative_albums, aes(x = album_release_year, y = albums)) +
 
 Ok so this data isn't particularly good. Likely what would be help is an `original_release_date` column. Buck was most active in the sixties while the data suggests his output was highest during the mid-nineties. Presumably these are re-issue dates. Still good to know &mdash; can't rely on that year data. 
 
-The [audio features](https://developer.spotify.com/documentation/web-api/reference/tracks/get-audio-features/) available through the spotify api are very interesting numeric summaries of songs and will be fun to play around with. I won't go into descriptions of each audio feature but we will calculate histograms of all Buck's songs for each feature. Most features range between 0 and 1 so the distributions can give us a sense of Buck's music tendencies.
+The [audio features](https://developer.spotify.com/documentation/web-api/reference/get-audio-features) available through the spotify api are very interesting numeric summaries of songs and will be fun to play around with. I won't go into descriptions of each audio feature but we will calculate histograms of all Buck's songs for each feature. Most features range between 0 and 1 so the distributions can give us a sense of Buck's music tendencies.
 
 ```{r, message=FALSE}
 buck %>% 

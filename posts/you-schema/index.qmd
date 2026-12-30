@@ -1,7 +1,7 @@
 ---
 title: I Scream, You Scream, We All Scream for an Arrow Schema
 author: Sam Albers
-date: last-modified
+date: '2024-09-24'
 slug: you-schema
 execute: 
   warning: true
@@ -58,7 +58,7 @@ read_parquet("quakes_partitioned/stations=10/part-0.parquet")
 
 Note that the station column has been dropped from the parquet file because it is contained within the partitioned structure (i.e. the directory name). 
 
-Apache Arrow has considerable functionality for dealing with partitioned data via its [dataset layer](https://arrow.apache.org/docs/java/dataset.html). The easiest way for us to take advantage of this in R is to use `open_dataset`, point it at the partitioned directory _and_ tell it that there is a partitioned variable:
+Apache Arrow has considerable functionality for dealing with partitioned data via its [dataset layer](https://arrow.apache.org/java/current/dataset.html). The easiest way for us to take advantage of this in R is to use `open_dataset`, point it at the partitioned directory _and_ tell it that there is a partitioned variable:
 
 ```{r}
 open_dataset("quakes_partitioned/", partitioning = "stations")

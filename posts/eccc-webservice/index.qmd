@@ -35,7 +35,7 @@ The most common question I get about the tidyhydat package goes something like t
 
 Previously the answer was... you can't. The HYDAT database is a historical database of hydrometric data. Data are validated and entered into HYDAT periodically. It is not updated in realtime. At the same time realtime data is only available for 30 days from the datamart. 
 
-Now, however, Environment and Climate Change Canada (ECCC) provided a [web service](https://wateroffice.ec.gc.ca/services/links_e.html) that provides realtime data for stations which extends back to about 18 months. This usually spans the gap for current data to when it gets into HYDAT. And since tidyhydat version 0.6.0 you can now access this data in R via the `realtime_ws` function. This post is a quick introduction to some of the usage of the web service from tidyhydat. 
+Now, however, Environment and Climate Change Canada (ECCC) provided a [web service](https://wateroffice.ec.gc.ca/services/index_e.html) that provides realtime data for stations which extends back to about 18 months. This usually spans the gap for current data to when it gets into HYDAT. And since tidyhydat version 0.6.0 you can now access this data in R via the `realtime_ws` function. This post is a quick introduction to some of the usage of the web service from tidyhydat. 
 
 Let's load a few packages to help illustrate this.
 

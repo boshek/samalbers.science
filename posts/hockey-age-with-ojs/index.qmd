@@ -1,7 +1,7 @@
 ---
 title: Talking (Hockey) Age with ObservableJS
 author: Sam Albers
-date: last-modified
+date: '2023-09-01'
 slug: hockey-age-with-ojs
 categories:
   - R
